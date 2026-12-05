@@ -1,0 +1,61 @@
+.pagina-login {
+    min-height: 100vh;
+    padding-block: 2rem;
+}
+
+.pagina-login__conteudo {
+    max-width: 75rem;
+}
+
+.pagina-login__linha {
+    min-height: calc(100vh - 4rem);
+}
+
+.apresentacao,
+.painel-acesso {
+    min-height: 18rem;
+}
+
+.marca {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.75rem;
+}
+
+.marca__simbolo {
+    display: block;
+    width: 3.5rem;
+    height: 3.5rem;
+    object-fit: contain;
+}
+
+.marca__nome {
+    font-size: 1.75rem;
+    font-weight: 700;
+    letter-spacing: -0.04em;
+    line-height: 1;
+}
+
+.marca__destaque {
+    color: var(--cor-verde);
+}
+
+.apresentacao__titulo {
+    margin-top: 2.5rem;
+    max-width: 26rem;
+    font-size: 2.75rem;
+    line-height: 1.15;
+    letter-spacing: -0.03em;
+}
+
+.apresentacao__destaque {
+    color: var(--cor-verde);
+}
+
+.apresentacao__descricao {
+    margin-top: 1.25rem;
+    max-width: 30rem;
+    font-size: 1.125rem;
+    line-height: 1.6;
+    color: var(--cor-texto-secundario);
+}
