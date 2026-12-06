@@ -59,3 +59,55 @@
     line-height: 1.6;
     color: var(--cor-texto-secundario);
 }
+
+.beneficios {
+    list-style: none;
+    margin-top: 2.25rem;
+    max-width: 30rem;
+    display: flex;
+    flex-direction: column;
+    gap: 1.25rem;
+}
+
+.beneficios__item {
+    display: flex;
+    align-items: flex-start;
+    gap: 1rem;
+}
+
+.beneficios__icone {
+    /* Símbolo provisório; os ícones definitivos entram na etapa 24. */
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+    width: 3rem;
+    height: 3rem;
+    border: 1px solid var(--cor-borda);
+    border-radius: 0.75rem;
+    background-color: var(--cor-painel);
+}
+
+.beneficios__icone::before {
+    content: "";
+    width: 0.75rem;
+    height: 0.75rem;
+    border-radius: 50%;
+    background-color: var(--cor-verde);
+}
+
+.beneficios__texto {
+    min-width: 0;
+}
+
+.beneficios__titulo {
+    font-size: 1rem;
+    line-height: 1.35;
+}
+
+.beneficios__descricao {
+    margin-top: 0.25rem;
+    font-size: 0.9375rem;
+    line-height: 1.5;
+    color: var(--cor-texto-secundario);
+}
