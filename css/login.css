@@ -111,3 +111,116 @@
     line-height: 1.5;
     color: var(--cor-texto-secundario);
 }
+
+.frase-apoio {
+    margin-top: 2.25rem;
+    max-width: 30rem;
+    padding: 1.25rem 1.5rem;
+    border: 1px solid var(--cor-borda);
+    border-radius: 0.75rem;
+    background-color: var(--cor-painel);
+    display: flex;
+    align-items: flex-start;
+    gap: 0.75rem;
+}
+
+.frase-apoio__aspas {
+    flex-shrink: 0;
+    color: var(--cor-verde);
+    font-size: 2rem;
+    font-weight: 700;
+    line-height: 0.9;
+}
+
+.frase-apoio__texto {
+    font-size: 0.9375rem;
+    line-height: 1.6;
+    color: var(--cor-texto-secundario);
+}
+
+.painel-acesso__caixa {
+    padding: 2rem;
+    border: 1px solid var(--cor-borda);
+    border-radius: 1rem;
+    background-color: var(--cor-painel);
+}
+
+.painel-acesso__cabecalho {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+}
+
+.painel-acesso__simbolo {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 4rem;
+    height: 4rem;
+    border: 1px solid var(--cor-borda);
+    border-radius: 1rem;
+    background-color: var(--cor-fundo);
+}
+
+.painel-acesso__icone {
+    display: block;
+    width: 2.5rem;
+    height: 2.5rem;
+    object-fit: contain;
+}
+
+.painel-acesso__titulo {
+    margin-top: 1.5rem;
+    font-size: 1.75rem;
+    line-height: 1.2;
+}
+
+.painel-acesso__descricao {
+    margin-top: 0.5rem;
+    font-size: 0.9375rem;
+    line-height: 1.5;
+    color: var(--cor-texto-secundario);
+}
+
+.painel-acesso__aviso {
+    margin-top: 0.875rem;
+    padding: 0.25rem 0.75rem;
+    border: 1px solid var(--cor-borda);
+    border-radius: 999px;
+    font-size: 0.8125rem;
+    line-height: 1.4;
+    color: var(--cor-texto-secundario);
+}
+
+.formulario-login {
+    margin-top: 1.75rem;
+    display: flex;
+    flex-direction: column;
+    gap: 1.25rem;
+}
+
+.campo {
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+}
+
+.campo__grupo-senha {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+}
+
+.campo__entrada {
+    width: 100%;
+    min-width: 0;
+}
+
+.campo__grupo-senha .campo__entrada {
+    flex: 1;
+}
+
+.campo__alternar-senha {
+    flex-shrink: 0;
+}

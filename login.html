@@ -56,11 +56,85 @@
                         </li>
                     </ul>
 
-                    <!-- Frase de apoio será inserida na próxima etapa. -->
+                    <div class="frase-apoio">
+                        <span class="frase-apoio__aspas" aria-hidden="true">“</span>
+                        <p class="frase-apoio__texto">
+                            “A melhor decisão financeira é aquela que você toma com informação de qualidade.”
+                        </p>
+                    </div>
                 </section>
 
-                <section class="col-12 col-lg-5 painel-acesso">
-                    <!-- Cabeçalho e formulário de acesso serão inseridos nas próximas etapas. -->
+                <section class="col-12 col-lg-5 painel-acesso" aria-labelledby="titulo-acesso">
+                    <div class="painel-acesso__caixa">
+                        <header class="painel-acesso__cabecalho">
+                            <div class="painel-acesso__simbolo" aria-hidden="true">
+                                <img class="painel-acesso__icone" src="images/icone.png" alt="">
+                            </div>
+
+                            <h2 id="titulo-acesso" class="painel-acesso__titulo">Bem-vindo de volta!</h2>
+
+                            <p class="painel-acesso__descricao">
+                                Faça login para acessar sua carteira
+                            </p>
+
+                            <p class="painel-acesso__aviso">
+                                Demonstração de interface — sem autenticação real
+                            </p>
+                        </header>
+
+                        <form id="form-login" class="formulario-login">
+                            <div class="campo">
+                                <label class="campo__rotulo" for="email">E-mail</label>
+                                <input
+                                    class="campo__entrada"
+                                    type="email"
+                                    id="email"
+                                    name="email"
+                                    placeholder="seu@email.com"
+                                    autocomplete="username"
+                                    required
+                                >
+                            </div>
+
+                            <div class="campo">
+                                <label class="campo__rotulo" for="senha">Senha</label>
+                                <div class="campo__grupo-senha">
+                                    <input
+                                        class="campo__entrada"
+                                        type="password"
+                                        id="senha"
+                                        name="senha"
+                                        placeholder="Sua senha"
+                                        autocomplete="current-password"
+                                        required
+                                    >
+                                    <button
+                                        id="alternar-senha"
+                                        class="campo__alternar-senha"
+                                        type="button"
+                                        aria-label="Mostrar senha"
+                                        aria-pressed="false"
+                                        aria-controls="senha"
+                                    >
+                                        Mostrar
+                                    </button>
+                                </div>
+                            </div>
+
+                            <!-- Lembrar de mim, recuperação e espaço de feedback entram nas etapas 14 e 15. -->
+
+                            <!-- Botão reservado para bloquear envio implícito por Enter até o JavaScript (etapa 27). -->
+                            <button
+                                id="botao-entrar"
+                                class="formulario-login__botao"
+                                type="submit"
+                                disabled
+                                hidden
+                            >
+                                Entrar
+                            </button>
+                        </form>
+                    </div>
                 </section>
             </div>
         </div>
